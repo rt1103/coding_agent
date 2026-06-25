@@ -4,6 +4,8 @@ import { bootStrapApp } from './app/bootstrap/index'
 
 const app = express()
 
+
+
 const PORT = parseInt(process.env.PORT as string) // Get the port number from environment variables and convert it to a number
 
 bootStrapApp(app, PORT)
